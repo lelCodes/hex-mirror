@@ -4,9 +4,9 @@
 
 | Measure | Lines added |
 |---|---|
-| **By Claude** | 806 |
+| **By Claude** | 807 |
 | **By the author** | 0 |
-| **Total since baseline** | 806 |
+| **Total since baseline** | 807 |
 
 Baseline commit `45e26fb` (2026-10-06). Regenerate with `node scripts/ai-attribution.mjs`.
 
@@ -17,6 +17,7 @@ Baseline commit `45e26fb` (2026-10-06). Regenerate with `node scripts/ai-attribu
 | `ci` | 1 | 535 | 0 |
 | `release` | 1 | 214 | 0 |
 | `chore` | 3 | 57 | 0 |
+| `docs` | 1 | 1 | 0 |
 
 ## Measurement Scope
 
@@ -44,4 +45,4 @@ Baseline commit `45e26fb` (2026-10-06). Regenerate with `node scripts/ai-attribu
 - `playwright-report/**`
 - `test-results/**`
 
-_Generated 2026-11-21 23:49:03Z.
+_Generated 2026-12-03 21:42:33Z.
